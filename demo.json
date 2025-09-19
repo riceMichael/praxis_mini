@@ -1,0 +1,46 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "Max Mustermann",
+      "birthdate": "1990-05-01",
+      "email": "max@example.com",
+      "phone": null
+    },
+    {
+      "id": 2,
+      "name": "Julia Becker",
+      "birthdate": "1996-08-07",
+      "email": "julia@example.com",
+      "phone": "+4912345678"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 500,
+      "patient_id": 1,
+      "date": "2025-10-10",
+      "reason": "Erstvorstellung"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 100,
+      "patient_id": 1,
+      "amount": 79.9,
+      "paid": true
+    },
+    {
+      "id": 101,
+      "patient_id": 1,
+      "amount": 20.0,
+      "paid": false
+    },
+    {
+      "id": 300,
+      "patient_id": 2,
+      "amount": 152.2,
+      "paid": false
+    }
+  ]
+}
